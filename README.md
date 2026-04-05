@@ -26,9 +26,10 @@ The goal of this project was to create an interactive user interface without usi
 
 This project demonstrates how far you can go with pure HTML and CSS without JavaScript. A part of my studies during Programming 1.
 
-## 📸 Preview
+##  Preview
 
-(Add a screenshot here)
+<img width="1898" height="867" alt="image" src="https://github.com/user-attachments/assets/e65dfe03-b080-4022-836c-4589baf6e4a5" />
+
 
 ## What I learned
 
